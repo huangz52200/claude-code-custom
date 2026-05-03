@@ -1,0 +1,14 @@
+{
+  "playwright": {
+    "type": "stdio",
+    "command": "npx",
+    "args": ["-y", "@playwright/mcp@latest"],
+    "description": "Perform browser automation tasks including screen capturing, form filling, and web scraping."
+  },
+  "context7": {
+    "type": "stdio",
+    "command": "npx",
+    "args": ["-y", "@upstash/context7-mcp@latest"],
+    "description": "Query the latest documentation of third-party libraries to avoid using deprecated APIs."
+  }
+}
